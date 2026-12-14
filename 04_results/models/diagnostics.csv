@@ -1,0 +1,2 @@
+model,random_effects,section_variance_two_level_baseline,story_variance_baseline,ICC_story_baseline,dharma_uniformity_p,dharma_dispersion_p,dharma_outliers_p,modelC_dispersion_phi
+A5_full,(1 | story_id),0,0.2216196289225891,0.06311274419971043,0.36975090057520965,0.59,1,157.10184930519912

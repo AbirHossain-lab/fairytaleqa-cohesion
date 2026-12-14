@@ -1,0 +1,5 @@
+Within-story slope,OR [95% CI],*p*,*p*~Holm~,AME (pp),90% CI,*p*~equiv~
+Referential overlap,"0.94 [0.88, 1.00]",.055,.110,-0.82,"[0.89, 0.99]",.105
+Semantic similarity (LSA),"0.99 [0.93, 1.05]",.717,.717,-0.15,"[0.94, 1.04]",.001
+Causal cohesion,"0.88 [0.83, 0.94]",< .001,< .001,-1.61,"[0.84, 0.93]",.733
+"Causal cohesion, causal-relationship questions (H3b)","0.85 [0.78, 0.93]",< .001,-,-3.68,-,.890

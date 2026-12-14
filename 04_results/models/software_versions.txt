@@ -1,0 +1,14 @@
+R=4.5.3
+R_year=2026
+lme4=2.0.6
+glmmTMB=1.1.14
+performance=0.20.0
+DHARMa=0.5.1
+dplyr=1.2.1
+readr=2.2.0
+lme4_year=2026
+glmmTMB_year=2026
+performance_year=2026
+DHARMa_year=2026
+dplyr_year=2026
+readr_year=2026

@@ -1,0 +1,5 @@
+analysis,term,n,OR,OR_lo,OR_hi,p
+Listed items outside the answer sentence (within story),out_all_w,9601,0.9252152602560105,0.8729183738664257,0.9806452738748129,0.008834944763338987
+Answer sentence contains a listed item,ans_has_all,9601,0.5038086821207072,0.4355227789696725,0.5828011769686993,2.8214004023999387e-20
+"Outside the answer sentence, adjusted for answer sentence",out_all_w,9601,0.9206099221686513,0.8680229513381857,0.9763827413650629,0.005843433693443258
+Answer sentence contains a causal connective (adjusted for section incidence),ans_has_conn,9601,0.558570824965314,0.47075676209495537,0.6627655545806017,2.4959402881747476e-11

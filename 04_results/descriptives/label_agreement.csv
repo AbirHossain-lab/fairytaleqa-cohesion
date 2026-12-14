@@ -1,0 +1,4 @@
+subset,questions_compared,stories,percent_agreement,cohens_kappa,a1_implicit_pct,a2_implicit_pct,both_explicit,a1_exp_a2_imp,a1_imp_a2_exp,both_implicit
+val+test (designed double annotation),2032,46,87.11,0.6572,25.98,24.21,1391,113,149,379
+train stories that also carry a second label,541,28,89.46,0.6621,18.48,20.15,408,33,24,76
+all double-labelled questions,2573,74,87.6,0.6591,24.41,23.36,1799,146,173,455

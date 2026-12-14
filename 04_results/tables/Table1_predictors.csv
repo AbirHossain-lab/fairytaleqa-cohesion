@@ -1,0 +1,8 @@
+Measure,*M*,*SD*,Range,Between stories (%),*r* with FKGL
+Content-word overlap (adjacent_overlap_cw_sent),0.070,0.056,0.00 to 1.00,15.7,.14
+Argument overlap (adjacent_overlap_argument_sent),0.175,0.092,0.00 to 1.00,9.2,.14
+Referential composite (mean of z scores),-0.000,0.879,-1.57 to 12.74,13.4,.16
+LSA similarity (lsa_1_all_sent),0.264,0.114,-0.10 to 0.85,15.4,.26
+Causal-list items per word (all_causal),0.010,0.009,0.00 to 0.07,6.0,.08
+Flesch-Kincaid Grade Level,7.2,3.3,-0.59 to 28.29,34.8,-
+Section length (words),155.5,62.9,18 to 447,50.3,.11

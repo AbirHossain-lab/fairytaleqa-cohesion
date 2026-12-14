@@ -1,0 +1,5 @@
+subset,stories,sections,questions,implicit_n,implicit_pct,summary_q_n,summary_q_pct
+all,278,4095,10580,2664,25.18,979,9.25
+train,232,3350,8548,2136,24.99,792,9.27
+val,23,380,1025,275,26.83,99,9.66
+test,23,365,1007,253,25.12,88,8.74

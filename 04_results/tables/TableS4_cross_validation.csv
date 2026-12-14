@@ -1,0 +1,5 @@
+Model,AUC,Log-loss,Brier score,AUC gain over baseline (range over repeats)
+"Narrative element, FKGL and log length (baseline)",0.795,0.4185,0.1348,-
+Baseline + causal cohesion (within and between),0.797,0.4179,0.1345,+0.0015 (0.0011 to 0.0020)
+Baseline + all three cohesion dimensions,0.798,0.4176,0.1345,+0.0026 (0.0019 to 0.0035)
+"Cohesion, FKGL and log length only (no narrative element)",0.540,0.5207,0.1690,-

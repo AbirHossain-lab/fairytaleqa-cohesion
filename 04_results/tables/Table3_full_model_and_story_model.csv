@@ -1,0 +1,22 @@
+Predictor,OR [95% CI],*p*
+Element: causal relationship,"6.71 [5.77, 7.79]",< .001
+Element: character,"0.42 [0.30, 0.58]",< .001
+Element: feeling,"15.08 [12.54, 18.13]",< .001
+Element: outcome resolution,"1.48 [1.17, 1.87]",.001
+Element: prediction,"14.96 [11.07, 20.22]",< .001
+Element: setting,"0.05 [0.02, 0.15]",< .001
+FKGL,"0.84 [0.78, 0.90]",< .001
+Log length,"1.06 [0.99, 1.14]",.088
+"Referential overlap, within story","0.94 [0.87, 1.01]",.088
+"Referential overlap, between stories","0.92 [0.83, 1.01]",.085
+"Semantic similarity, within story","1.02 [0.95, 1.09]",.597
+"Semantic similarity, between stories","1.11 [1.00, 1.24]",.047
+"Causal cohesion, within story","0.89 [0.83, 0.94]",< .001
+"Causal cohesion, between stories","0.98 [0.90, 1.06]",.614
+**Model C (stories)**,,
+"Referential overlap, story mean","0.88 [0.82, 0.95]",.001
+"Semantic similarity, story mean","1.09 [1.01, 1.18]",.032
+"Causal cohesion, story mean","0.97 [0.91, 1.03]",.276
+Global cohesion,"1.03 [0.96, 1.11]",.426
+FKGL,"0.99 [0.94, 1.05]",.857
+Log length,"1.07 [1.00, 1.13]",.040

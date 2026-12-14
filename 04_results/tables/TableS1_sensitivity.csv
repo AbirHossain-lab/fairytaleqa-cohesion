@@ -1,0 +1,10 @@
+Analysis,Questions,Stories,Referential,Semantic (LSA),Causal cohesion
+Main analysis,9601,278,"0.94 [0.88, 1.00]<br>*p* = .055","0.99 [0.93, 1.05]<br>*p* = .717","0.88 [0.83, 0.94]<br>*p* < .001"
+Narrative element removed,9601,278,"0.95 [0.90, 1.01]<br>*p* = .083","0.99 [0.94, 1.04]<br>*p* = .697","0.94 [0.90, 1.00]<br>*p* = .039"
+Labels agreed by both annotators,2047,74,"0.94 [0.80, 1.10]<br>*p* = .435","1.06 [0.92, 1.22]<br>*p* = .395","0.83 [0.72, 0.97]<br>*p* = .022"
+Duplicated questions removed,9588,278,"0.94 [0.88, 1.00]<br>*p* = .052","0.99 [0.93, 1.05]<br>*p* = .708","0.88 [0.83, 0.94]<br>*p* < .001"
+"Local/summary labels, not links",9576,278,"0.94 [0.88, 1.00]<br>*p* = .046","0.99 [0.93, 1.05]<br>*p* = .690","0.89 [0.83, 0.94]<br>*p* < .001"
+FKGL components instead of FKGL,9601,278,"0.93 [0.87, 0.99]<br>*p* = .030","0.98 [0.93, 1.05]<br>*p* = .629","0.88 [0.83, 0.94]<br>*p* < .001"
+Collection as fixed effect,9601,278,"0.94 [0.88, 1.00]<br>*p* = .051","0.99 [0.93, 1.05]<br>*p* = .756","0.88 [0.83, 0.94]<br>*p* < .001"
+Sections under 50 words removed,9517,278,"0.94 [0.88, 1.00]<br>*p* = .055","0.99 [0.93, 1.05]<br>*p* = .641","0.89 [0.84, 0.94]<br>*p* < .001"
+Word2vec added (semantic),9601,278,-,"0.97 [0.91, 1.04]<br>*p* = .442",-

@@ -1,0 +1,6 @@
+,Referential composite,lsa_1_all_sent,all_causal,fkgl,logw
+Referential composite,1.0,0.522,0.076,0.159,0.028
+lsa_1_all_sent,0.522,1.0,0.054,0.258,0.068
+all_causal,0.076,0.054,1.0,0.082,0.001
+fkgl,0.159,0.258,0.082,1.0,0.146
+logw,0.028,0.068,0.001,0.146,1.0

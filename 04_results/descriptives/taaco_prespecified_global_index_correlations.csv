@@ -1,0 +1,4 @@
+,adjacent_overlap_cw_para,lsa_1_all_para,word2vec_1_all_para
+adjacent_overlap_cw_para,1.0,0.64,0.28
+lsa_1_all_para,0.64,1.0,0.51
+word2vec_1_all_para,0.28,0.51,1.0

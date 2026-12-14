@@ -1,0 +1,9 @@
+Exploratory analysis,Questions,OR [95% CI],*p*
+"Model B, global cohesion: main",961,"1.47 [1.20, 1.79]",< .001
+"Model B, global cohesion: original paragraphs",961,"1.14 [0.94, 1.39]",.182
+"Model B, global cohesion: lexical only",961,"1.44 [1.12, 1.83]",.004
+"Model B, global cohesion: word2vec added",961,"1.40 [1.14, 1.72]",.001
+"Model A, temporal connectives (within story)","9,601","0.99 [0.94, 1.05]",.806
+"Model A, additive connectives (within story)","9,601","0.98 [0.92, 1.04]",.527
+"Model A, logical connectives (within story)","9,601","0.92 [0.87, 0.98]",.009
+Causal cohesion (within story) predicting a causal-relationship question,"9,601","1.12 [1.07, 1.18]",< .001

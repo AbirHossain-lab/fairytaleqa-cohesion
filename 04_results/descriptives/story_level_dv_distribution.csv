@@ -1,0 +1,2 @@
+stories,mean,sd,min,q25,median,q75,max,n_stories_0pct,n_stories_100pct,questions_per_story_min,questions_per_story_median,questions_per_story_max,sections_per_story_mean,sections_per_story_min,sections_per_story_max
+278,0.2363,0.0973,0.0,0.1724,0.2321,0.3,0.5455,6,0,5,25.0,161,14.7302,2,60

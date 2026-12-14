@@ -1,0 +1,5 @@
+permuted outcome (code check): FALSE
+Sample A: 9601 questions, 3384 sections, 278 stories (excluded for <2 sentences: 18 questions)
+Causal-relationship questions (H3b): 2544; Sample B: 961 questions in 219 stories; Model C: 278 stories
+Random effects for Model A: (1 | story_id)
+Singular fits: 

@@ -1,0 +1,7 @@
+label,n,median_match_share,pct_answer_sentence_any_listed,pct_answer_sentence_connective,element
+explicit,7525,1,25.382059800664454,17.408637873754156,NA
+implicit,2076,0.3333333333333333,16.473988439306357,12.042389210019268,NA
+explicit,1588,NA,NA,27.70780856423174,causal relationship
+implicit,956,NA,NA,14.853556485355648,causal relationship
+explicit,421,NA,NA,15.676959619952493,feeling
+implicit,544,NA,NA,5.698529411764706,feeling

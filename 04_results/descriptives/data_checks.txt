@@ -1,0 +1,19 @@
+Duplicated section numbers in remarkable-rocket: [5] (later copies kept as separate sections with suffix 'b'; questions link to the first)
+Questions with no matching story in story_meta.csv: 0
+Stories in story_meta.csv: 278; stories with question files: 278; stories with section files: 278
+Questions read: 10580; sum of story_meta 'questions': 10580
+Sections read: 4095; sum of story_meta 'sections': 4095
+ex-or-im1 values: {"explicit": 7916, "implicit": 2664}
+ex-or-im2 values (val/test only expected): {"test": 1007, "train": 542, "val": 1025} non-empty per split
+local-or-sum values: {"local": 9601, "summary": 979}
+attribute1 values: {"action": 3343, "causal relationship": 2939, "character": 1173, "feeling": 1024, "outcome resolution": 986, "setting": 630, "prediction": 485}
+attribute2 non-empty: 768 -> {"prediction": 222, "action": 222, "feeling": 143, "outcome resolution": 134, "character": 32, "causal relationship": 9, "setting": 6}
+Questions whose cor_section could not be parsed or points to a missing section: 0
+'local' questions linked to >1 section: 7
+'summary' questions linked to exactly 1 section: 25
+Exact duplicate question texts within a story: 16 rows (1 pairs with different labels); flagged in questions_master.dup_question_in_story
+Stories where question count differs from story_meta: 0
+Readability: spaCy 3.8.21 (core_web_sm 3.8.0), pyphen 0.19.0
+Story level: R^2 of FKGL regressed on words/sentence + syllables/word = 1.0000 (coefs 0.390, 11.800, intercept -15.590)
+Story-level FKGL range (this script): 0.14 to 12.05; section-level: -0.59 to 33.84
+ex-or-im2 values (all splits): {"": 8006, "explicit": 1972, "implicit": 601, "doubt": 1} ('doubt' and empty are excluded from agreement)

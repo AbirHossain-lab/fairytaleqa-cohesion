@@ -1,0 +1,9 @@
+,adjacent_overlap_cw_sent,adjacent_overlap_argument_sent,lsa_1_all_sent,word2vec_1_all_sent,all_causal,all_temporal,all_additive,all_logical
+adjacent_overlap_cw_sent,1.0,0.55,0.54,0.11,0.05,0.03,0.03,0.03
+adjacent_overlap_argument_sent,0.55,1.0,0.4,0.14,0.07,0.12,0.01,0.1
+lsa_1_all_sent,0.54,0.4,1.0,0.27,0.05,0.07,0.06,0.04
+word2vec_1_all_sent,0.11,0.14,0.27,1.0,-0.01,0.01,-0.03,0.02
+all_causal,0.05,0.07,0.05,-0.01,1.0,-0.03,-0.02,0.13
+all_temporal,0.03,0.12,0.07,0.01,-0.03,1.0,0.11,0.17
+all_additive,0.03,0.01,0.06,-0.03,-0.02,0.11,1.0,0.18
+all_logical,0.03,0.1,0.04,0.02,0.13,0.17,0.18,1.0

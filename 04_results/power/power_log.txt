@@ -1,0 +1,5 @@
+Design: 9601 questions, 3384 sections, 278 stories (Sample A)
+Null model (real outcome, element + clustering only): SD story = 0.465, SD section = 5.33e-09
+Alpha = .05/3 two-sided, effect counted only if negative; 60 simulations per OR; 26.2 minutes
+Simulated predictor: referential composite (within-story part, per SD); FKGL, log length and the between-story term entered with zero true effect.
+Random effects in simulation and refits: (1 | story_id)

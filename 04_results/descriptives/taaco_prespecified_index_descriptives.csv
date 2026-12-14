@@ -1,0 +1,12 @@
+level,index,n,n_missing,mean,sd,min,median,max,n_zero
+"section (4,095)",adjacent_overlap_cw_sent,4095,0,0.0688,0.057,0.0,0.0588,1.0,478
+"section (4,095)",adjacent_overlap_argument_sent,4095,0,0.1708,0.0954,0.0,0.1667,1.0,185
+"section (4,095)",lsa_1_all_sent,4095,0,0.2589,0.116,-0.1001,0.2473,0.8541,30
+"section (4,095)",word2vec_1_all_sent,4095,0,0.7606,0.1139,-0.018,0.7868,0.9069,29
+"section (4,095)",all_causal,4095,0,0.01,0.0095,0.0,0.0086,0.0741,1123
+"section (4,095)",all_temporal,4095,0,0.0213,0.0135,0.0,0.0202,0.1111,351
+"section (4,095)",all_additive,4095,0,0.058,0.022,0.0,0.0566,0.1765,21
+"section (4,095)",all_logical,4095,0,0.0321,0.0172,0.0,0.0308,0.125,165
+"story, sections as paragraphs (278)",adjacent_overlap_cw_para,278,0,0.2231,0.0787,0.0575,0.2118,0.8693,0
+"story, sections as paragraphs (278)",lsa_1_all_para,278,0,0.6133,0.1074,0.2809,0.6222,0.9136,0
+"story, sections as paragraphs (278)",word2vec_1_all_para,278,0,0.9216,0.04,0.6125,0.9312,0.9871,0
